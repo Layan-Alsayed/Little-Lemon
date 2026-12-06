@@ -1,0 +1,72 @@
+.specials {
+  padding: 3rem 0;
+}
+.specials__header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+.specials__header .section-title {
+  margin: 0;
+}
+.specials__grid {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: 1fr;
+}
+.special-card {
+  display: flex;
+  flex-direction: column;
+}
+.special-card__image {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+}
+.special-card__body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 1.25rem;
+}
+.special-card__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.5rem;
+  margin-bottom: 0.75rem;
+}
+.special-card__price {
+  margin: 0;
+  font-weight: 700;
+  /* Darker than brand salmon so the small text meets WCAG AA contrast. */
+  color: #b4532a;
+}
+.special-card__description {
+  color: var(--color-primary-green);
+  flex: 1;
+}
+.special-card__link {
+  font-weight: 700;
+  text-decoration: none;
+  color: var(--color-highlight-dark);
+}
+.special-card__link:hover {
+  text-decoration: underline;
+}
+@media (min-width: 768px) {
+  .specials {
+    padding-top: 6rem;
+  }
+  .specials__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (min-width: 1024px) {
+  .specials__grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

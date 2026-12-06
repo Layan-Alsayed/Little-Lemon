@@ -1,0 +1,18 @@
+.booking-page__banner {
+  background: var(--color-primary-green);
+  color: var(--color-highlight-light);
+  padding: 2.5rem 0 1.5rem;
+}
+.booking-page__banner .display-title {
+  color: var(--color-primary-yellow);
+}
+.booking-page__banner .subtitle {
+  margin-bottom: 0;
+}
+.booking-page__content {
+  padding-top: 2rem;
+  padding-bottom: 4rem;
+}
+.booking-page__intro {
+  max-width: 60ch;
+}

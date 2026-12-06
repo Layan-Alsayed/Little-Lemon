@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+  <rect width="600" height="400" fill="#FBDABB"/>
+  <circle cx="300" cy="210" r="140" fill="#FFFFFF" opacity="0.9"/>
+  <circle cx="300" cy="210" r="110" fill="#C8553D"/>
+  <circle cx="250" cy="180" r="26" fill="#F4CE14"/>
+  <circle cx="345" cy="175" r="20" fill="#EE9972"/>
+  <circle cx="330" cy="250" r="24" fill="#495E57"/>
+  <circle cx="270" cy="255" r="16" fill="#FBDABB"/>
+  <text x="300" y="380" text-anchor="middle" font-family="Karla, Arial, sans-serif" font-size="26" font-weight="700" fill="#333">Bruschetta</text>
+</svg>

@@ -1,0 +1,41 @@
+.hero {
+  background: var(--color-primary-green);
+  color: var(--color-highlight-light);
+  padding: 2.5rem 0;
+}
+.hero .display-title {
+  color: var(--color-primary-yellow);
+}
+.hero__inner {
+  display: grid;
+  gap: 2rem;
+  align-items: center;
+}
+.hero__lead {
+  font-size: 1.15rem;
+  max-width: 32ch;
+  margin-bottom: 1.5rem;
+}
+.hero__image {
+  border-radius: var(--radius);
+  width: 100%;
+  max-height: 320px;
+  object-fit: cover;
+}
+@media (min-width: 768px) {
+  .hero {
+    padding: 3rem 0 0;
+  }
+  .hero__inner {
+    grid-template-columns: 1fr 1fr;
+  }
+  .hero__text {
+    padding-bottom: 3rem;
+  }
+  /* Image overlaps into the next section, as in the design mock-up. */
+  .hero__image {
+    max-height: 380px;
+    margin-bottom: -4rem;
+    box-shadow: var(--shadow);
+  }
+}

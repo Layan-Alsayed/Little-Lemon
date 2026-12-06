@@ -1,0 +1,62 @@
+.booking-form {
+  display: grid;
+  gap: 1.25rem;
+  max-width: 480px;
+  padding: 1.5rem;
+  background: var(--color-highlight-light);
+  border-radius: var(--radius);
+}
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+.form-field label {
+  font-weight: 700;
+  color: var(--color-primary-green);
+}
+.form-field input,
+.form-field select {
+  font: inherit;
+  padding: 0.7rem 0.75rem;
+  min-height: 44px; /* comfortable touch target */
+  border: 2px solid #8a9a94;
+  border-radius: var(--radius-sm);
+  background: var(--color-white);
+  color: var(--color-highlight-dark);
+}
+.form-field input:focus-visible,
+.form-field select:focus-visible {
+  border-color: var(--color-primary-green);
+}
+.form-field select:disabled {
+  background: #f3f3f3;
+  cursor: not-allowed;
+}
+.form-field [aria-invalid='true'] {
+  border-color: var(--color-error);
+}
+.form-hint {
+  margin: 0;
+  font-size: 0.875rem;
+  color: #4d4d4d;
+}
+.form-error {
+  margin: 0;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--color-error);
+}
+.form-error--banner {
+  padding: 0.75rem 1rem;
+  border-radius: var(--radius-sm);
+  background: #fdecea;
+}
+.booking-form__submit {
+  width: 100%;
+}
+@media (min-width: 768px) {
+  .booking-form {
+    padding: 2rem;
+  }
+}

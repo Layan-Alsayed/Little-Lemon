@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 56" role="img" aria-label="Little Lemon">
+  <ellipse cx="28" cy="31" rx="18" ry="15" fill="#F4CE14"/>
+  <path d="M28 16c3-7 10-9 14-7-3 5-8 8-14 7z" fill="#495E57"/>
+  <text x="54" y="25" font-family="Karla, Arial, sans-serif" font-weight="800" font-size="17" letter-spacing="2" fill="#495E57">LITTLE</text>
+  <text x="54" y="46" font-family="Karla, Arial, sans-serif" font-weight="800" font-size="17" letter-spacing="2" fill="#495E57">LEMON</text>
+</svg>
